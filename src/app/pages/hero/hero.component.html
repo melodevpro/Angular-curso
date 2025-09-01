@@ -1,6 +1,5 @@
-<h1>Formulario en Angular</h1>
 
-<h1>{{ name() }}</h1>
+<h2>{{ name() }}</h2>
 
 <dl>
   <td>Nombre:</td>
@@ -10,10 +9,10 @@
   <dd>{{ age() }}</dd>
 
   <td>Método:</td>
-  <dd>{{ getHeroDescription() }}</dd>
+  <dd>{{ heroDescription() }}</dd>
 
   <td>Capitalizado:</td>
-  <dd> {{ name().toUpperCase() }} </dd>
+  <dd> {{ name() | uppercase}} </dd>
 </dl>
 
 <button (click)="changeHero()" class="btn btn-primary mx-2">
